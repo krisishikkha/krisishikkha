@@ -4,7 +4,7 @@
 var EXAMS_REGISTRY = [
     {
         id: 'bina-so-exam-1',
-        title: 'BSRI SO Exam – 1 access code:2025"',
+        title: 'BRRI SO Exam – 1 access code:2027"',
         file: 'bina-so-exam-1.js',
         dataVar: 'EXAM_BSRI_SO_1'
     },
