@@ -132,30 +132,40 @@ body {
     position: sticky;
     top: 0;
     background: var(--we-bg);
-    padding: 10px 16px;
+    padding: 6px 10px;
     z-index: 5;
     border-bottom: 1px solid var(--we-border);
 }
 .we-timer {
     font-weight: 700;
     color: var(--we-danger);
-    font-size: 1rem;
-    margin-bottom: 8px;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
     text-align: center;
+    line-height: 1.2;
 }
+
+/* Compact question navigator: CSS Grid, 15 boxes per row on mobile */
 .we-navigator {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(15, minmax(0, 1fr));
+    gap: 3px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
 }
 .we-nav-btn {
-    width: 34px;
-    height: 34px;
-    border-radius: 6px;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    padding: 0;
+    margin: 0;
+    border-radius: 4px;
     border: 1px solid var(--we-border);
     background: #fff;
-    font-size: 0.85rem;
+    font-size: 0.68rem;
+    line-height: 1;
     cursor: pointer;
 }
 .we-nav-answered {
@@ -315,11 +325,24 @@ body {
     padding: 30px 10px;
 }
 
+/* ===== Very small phones: 12 boxes per row (60 questions = 5 rows) ===== */
+@media (max-width: 360px) {
+    .we-navigator {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .we-nav-btn { font-size: 0.7rem; }
+}
+
 /* ===== Tablet/Desktop ===== */
 @media (min-width: 640px) {
     .we-exam-grid { grid-template-columns: 1fr 1fr; }
     .we-result-grid { grid-template-columns: repeat(5, 1fr); }
-    .we-nav-btn { width: 38px; height: 38px; }
+    .we-navigator {
+        grid-template-columns: repeat(20, minmax(0, 1fr));
+        gap: 4px;
+        max-width: 560px;
+    }
+    .we-nav-btn { font-size: 0.8rem; }
 }
 /* ===== PDF Render Area (হিডেন, শুধু html2canvas ক্যাপচারের জন্য) ===== */
 .we-pdf-render-area {
