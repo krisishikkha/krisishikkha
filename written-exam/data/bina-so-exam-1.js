@@ -1,10 +1,10 @@
 var EXAM_BSRI_SO_1 = {
     id: "bina-so-exam-1",
-    title: "BSRI SO Exam – 1 access code:2025",
+    title: "BRRI SO Exam – 1 access code:2027",
 status: "live",   // এখানে: "draft" | "live" | "locked" | "archive"
     institute: "Bangladesh Sugarcrop Research Institute",
     setName: "Model Test – 01",
-    accessCode: "2025",
+    accessCode: "2027",
     durationMinutes: 60,
     totalMarks: 60,
     negativeMark: 0,
