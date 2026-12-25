@@ -124,7 +124,7 @@ var EXAMS_REGISTRY = [
 },
 {
         id: 'brri-so-exam-1',
-        title: 'BRRI SO Exam -1',
+        title: 'BRRI SO Exam -1🔴',
         file: 'brri-so-exam-1.js',
         dataVar: 'EXAM_BRRI_SO_1'
     }
