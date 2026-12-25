@@ -61,10 +61,10 @@ var EXAM_BRRI_SO_1 = {
         },
         {
             id: 8,
-            question: "Black band disease of jute is caused by which fungus?",
-            acceptedAnswers: ["Botryodiplodia theobromae", "botryodiplodia theobromae", "Lasiodiplodia theobromae", "lasiodiplodia theobromae", "B. theobromae", "b. theobromae", "Botryodiplodia", "botryodiplodia", "বট্রায়োডিপ্লোডিয়া থিওব্রোমি", "বট্রিওডিপ্লোডিয়া থিওব্রোমি", "বট্রায়োডিপ্লোডিয়া"],
+            question: "Along with Kataribhog, which aromatic rice received GI recognition through the initiative of BRRI?",
+            acceptedAnswers: ["Kalijira", "kalijira", "Kalizira", "kalizira", "Kalijira rice", "kalijira rice", "কালিজিরা", "কালিজিরা ধান", "কালিজিরা চাল"],
             marks: 1,
-            explanation: "পাটের অন্যান্য রোগ: Stem rot (Macrophomina phaseolina), Anthracnose (Colletotrichum corchorum), Soft rot (Sclerotium rolfsii)। পাটের Mosaic virus এর বাহক Whitefly।"
+            explanation: "GI (Geographical Indication) হলো নির্দিষ্ট ভৌগোলিক অঞ্চলের পণ্যের বিশেষ গুণ ও সুনামের স্বীকৃতি। সুগন্ধি ধানের কয়েকটি আধুনিক জাত: ব্রি ধান৩৪, ৩৭, ৩৮।"
         },
         {
             id: 9,
@@ -89,10 +89,10 @@ var EXAM_BRRI_SO_1 = {
         },
         {
             id: 12,
-            question: "Which BINA rice variety is the aromatic one developed from the local Kalijira type?",
-            acceptedAnswers: ["Binadhan-13", "Binadhan 13", "Binadhan13", "BINA dhan13", "BINA dhan 13", "BINA dhan-13", "binadhan-13", "বিনাধান-১৩", "বিনাধান ১৩", "বিনাধান১৩", "বিনা ধান-১৩", "বিনা ধান১৩"],
+            question: "Which drought-tolerant T. Aman variety of BRRI produces rice similar to Jirashail and Minikit?",
+            acceptedAnswers: ["BRRI dhan57", "BRRI dhan 57", "BRRI dhan-57", "BRRI Dhan57", "BRRI Dhan 57", "brri dhan57", "brri dhan 57", "ব্রি ধান৫৭", "ব্রি ধান ৫৭", "ব্রি ধান-৫৭", "ব্রি ধান57", "ব্রি ধান 57"],
             marks: 1,
-            explanation: "BINA = Bangladesh Institute of Nuclear Agriculture। অন্যান্য: বিনাধান-৮ ও ১০ (salt tolerant), ১৫ ও ১৬ (photo-insensitive), ১৭ ও ১৯ (drought tolerant)।"
+            explanation: "গড় জীবনকাল প্রায় ১০৫ দিন ও উচ্চতা ১১৫ সেমি। খরা সহনশীল আরেকটি রোপা আমন জাত ব্রি ধান৫৬ (প্রায় ১১০ দিন)।"
         },
         {
             id: 13,
