@@ -121,7 +121,13 @@ var EXAMS_REGISTRY = [
     title: 'BSRI SO Exam – 20',
     file: 'bsri-so-exam-20.js',
     dataVar: 'EXAM_BSRI_SO_20'
-}
+},
+{
+        id: 'brri-so-exam-1',
+        title: 'BRRI SO Exam -1',
+        file: 'brri-so-exam-1.js',
+        dataVar: 'EXAM_BRRI_SO_1'
+    }
     // নতুন exam যোগ করতে এখানে কমা দিয়ে আরেকটা object বসান, উদাহরণ:
     // { id: 'bari-so-exam-3', title: 'BARI SO Exam – 03', file: 'bari-so-exam-3.js', dataVar: 'EXAM_BARI_SO_3' }
 ];
