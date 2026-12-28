@@ -1,5 +1,5 @@
 var EXAM_BRRI_SO_2 = {
-    id: "bsri-so-exam-2",
+    id: "brri-so-exam-2",
     title: "BRRI SO Exam – 2🔴",
     status: "live",
     institute: "Bangladesh Rice Research Institute",
