@@ -1,7 +1,7 @@
 var EXAM_BRRI_SO_1 = {
     id: "brri-so-exam-1",
     title: "BRRI SO Exam – 1🔴",
-    status: "live",
+    status: "draft",
     institute: "Bangladesh Rice Research Institute",
     setName: "Model Test – 17",
     accessCode: "9393",
